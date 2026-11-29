@@ -127,7 +127,10 @@
   <script>
   /* Google Ads (AW-969285863): parte SOLO dopo il consenso marketing dato nel banner in fondo
      alla pagina. Consent Mode v2: tutto negato finché non si accetta. Il consenso resta salvato
-     6 mesi nel cookie cc_cookie. Stessa impostazione delle pagine informative di Kinesiologia Studio. */
+     6 mesi nel cookie tecnico cc_cookie ("necessari" = rifiutato, "necessari,marketing" = accettato).
+     Stessa impostazione delle pagine informative di Kinesiologia Studio.
+     Quello che il banner e privacy.html#cookie dichiarano deve corrispondere a quello che parte qui:
+     se si aggiunge uno strumento (Meta Pixel, Analytics…) vanno aggiornati tutti e due. */
   window.dataLayer=window.dataLayer||[];
   function gtag(){dataLayer.push(arguments);}
   gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
@@ -143,7 +146,8 @@
   };
   window.initGoogleAds=function(){
     if(window.__googleAdsAvviato)return;window.__googleAdsAvviato=true;
-    gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});
+    /* Si sblocca solo la misurazione degli annunci: non c'è Analytics, quindi analytics_storage resta negato */
+    gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});
     gtag('js',new Date());
     gtag('config',window.GOOGLE_ADS_ID);
     var s=document.createElement('script');s.async=true;
@@ -151,7 +155,9 @@
     document.head.appendChild(s);
   };
 
-  /* Sostituire PIXEL_ID_DA_INSERIRE con l'ID del Pixel (Business Manager > Gestore eventi). */
+  /* Meta Pixel: NON attivo. Resta pronto per quando servirà: sostituire PIXEL_ID_DA_INSERIRE con l'ID
+     del Pixel (Business Manager > Gestore eventi) e, PRIMA di pubblicare, riaggiungere Meta nel testo
+     del banner qui sotto e nella sezione "Cookie" di privacy.html (cookie _fbp, 90 giorni). */
   window.META_PIXEL_ID='PIXEL_ID_DA_INSERIRE';
   window.initMetaPixel=function(){
     if(window.fbq||!window.META_PIXEL_ID||window.META_PIXEL_ID==='PIXEL_ID_DA_INSERIRE')return;
@@ -543,7 +549,7 @@
   <div class="contenitore">
     <p><b>Che Postura!</b> è un progetto di Davide Scuderi e Dott.ssa Morena Anastasi, Modena. <a href="../">Il sito</a> · <a href="../blog/">Blog</a></p>
     <p>Trattamenti e attività motoria non sostituiscono la diagnosi e le terapie del medico. Bite e plantari vengono realizzati dagli studi specializzati con cui collaboriamo.</p>
-    <p><a href="../privacy.html#cookie">Informativa privacy</a> · <a href="#" id="cookie-preferenze">Preferenze cookie</a></p>
+    <p><a href="../privacy.html">Informativa privacy</a> · <a href="../privacy.html#cookie">Cookie</a> · <a href="#" id="cookie-preferenze">Preferenze cookie</a></p>
   </div>
 </footer>
 
@@ -554,10 +560,11 @@
   <a class="pren" href="https://calendly.com/infokinesiologia/consulenza" target="_blank" rel="noopener" onclick="apriCalendario(event)">Prenota</a>
 </div>
 
-<!-- Banner cookie: stesso testo delle pagine informative di Kinesiologia Studio -->
-<div class="cookie" id="cookie" role="dialog" aria-label="Cookie e privacy" hidden>
+<!-- Banner cookie. Il testo elenca solo gli strumenti davvero attivi (oggi: Google Ads); va tenuto
+     allineato con privacy.html#cookie. Finché non si sceglie, nessun cookie di marketing. -->
+<div class="cookie" id="cookie" role="dialog" aria-modal="false" aria-labelledby="cookie-testo" hidden>
   <div class="contenitore">
-    <p>Solo se accetti, questa pagina usa i cookie di Google Ads e Meta per capire se gli annunci portano prenotazioni e chiamate. Se rifiuti non viene tracciato nulla e la pagina funziona lo stesso. <a href="../privacy.html#cookie">Informativa privacy</a></p>
+    <p id="cookie-testo">Solo se accetti, questa pagina usa i cookie di Google Ads per capire se gli annunci portano prenotazioni, messaggi e chiamate. Se rifiuti non viene tracciato nulla e la pagina funziona lo stesso. La tua scelta resta salvata 6 mesi in un cookie tecnico e puoi cambiarla da "Preferenze cookie" in fondo alla pagina. <a href="../privacy.html#cookie">Informativa privacy e cookie</a></p>
     <div class="cookie-azioni">
       <button type="button" id="cookie-rifiuta">Rifiuta</button>
       <button type="button" id="cookie-accetta">Accetta</button>
