@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regali di Natale — Che Postura! Modena</title>
+  <meta name="description" content="Tre percorsi Che Postura! da regalare: valutazione posturale e trattamento con Davide, sedute di movimento con Morena. Il voucher arriva su WhatsApp, da stampare o mettere sotto l'albero.">
+  <link rel="canonical" href="https://davidemcb.github.io/che-postura/regali/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Regala un percorso, non una seduta — Che Postura!">
+  <meta property="og:description" content="Tre percorsi da regalare con Davide Scuderi e Morena Anastasi, a Modena. Il voucher arriva su WhatsApp.">
+  <meta property="og:url" content="https://davidemcb.github.io/che-postura/regali/">
+  <meta property="og:image" content="https://davidemcb.github.io/che-postura/regali/cartoline/regalo-percorso-anteprima.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Instrument+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="../stile.css">
+  <style>
+    /* Solo quanto serve in più rispetto al sito: i tre pacchetti e la loro scheda */
+    .pacchetti { display: grid; gap: 22px; margin-top: 44px; }
+    .pacchetto { background: var(--carta); border: 2px solid var(--verde); border-radius: 22px; overflow: hidden; scroll-margin-top: 90px; }
+    .pacchetto.grande { border-color: var(--arancio); }
+    .p-testa { background: var(--verde-scuro); color: var(--crema); padding: 24px 30px; display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+    .pacchetto.grande .p-testa { background: var(--arancio); color: #fff; }
+    .p-testa .n { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .85; }
+    .p-testa h3 { font-size: clamp(28px, 3.6vw, 36px); color: inherit; margin-top: 4px; }
+    .p-prezzo { text-align: right; }
+    .p-prezzo .ora { font-family: var(--serif); font-weight: 700; font-size: clamp(32px, 4vw, 40px); line-height: 1; }
+    .p-prezzo .prima { font-size: 15px; opacity: .85; text-decoration: line-through; }
+    .p-corpo { padding: 26px 30px 30px; }
+    .p-per { font-size: 17px; color: var(--tenue); }
+    .p-per b { color: var(--inchiostro); }
+    .chi { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 20px; }
+    .chi .box { background: var(--sabbia); border-radius: 16px; padding: 18px 20px; }
+    .chi .ruolo { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--arancio); margin-bottom: 8px; }
+    .chi ul { list-style: none; display: grid; gap: 7px; font-size: 16px; line-height: 1.45; }
+    .chi li { position: relative; padding-left: 24px; }
+    .chi li::before { content: '✓'; position: absolute; left: 0; color: var(--verde); font-weight: 700; }
+    .chi li.omaggio::before { content: '🎁'; left: -3px; }
+    .in-piu { margin-top: 16px; font-size: 16px; color: var(--tenue); }
+    .in-piu b { color: var(--inchiostro); }
+    .ritmo { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--linea); font-size: 15.5px; color: var(--tenue); }
+    .p-azioni { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .p-azioni .bottone.bordo { background: transparent; color: var(--verde-scuro); border: 2px solid var(--verde-scuro); }
+    .p-azioni .bottone.bordo:hover { background: var(--sabbia); }
+    .scadenza { margin-top: 26px; text-align: center; font-weight: 700; color: var(--rosso); }
+    .come { background: var(--carta); border: 1px solid var(--linea); border-radius: 22px; padding: 30px; margin-top: 44px; }
+    .come ol { padding-left: 22px; margin-top: 14px; display: grid; gap: 8px; font-size: 17px; }
+    .come p.nota { margin-top: 16px; font-size: 15.5px; color: var(--tenue); }
+    .social { margin-top: 18px; font-size: 15px; color: var(--tenue); }
+    @media (max-width: 860px) {
+      .chi { grid-template-columns: 1fr; }
+      .p-testa, .p-corpo { padding-left: 22px; padding-right: 22px; }
+      .pacchetto { scroll-margin-top: 70px; }
+    }
+    @media print {
+      .testata, footer, .p-azioni, .scadenza, .social { display: none; }
+      .pacchetto { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="testata">
+  <div class="contenitore">
+    <a class="marchio" href="../">Che Postura<span>!</span></a>
+    <nav>
+      <a href="../#problema">Il problema</a>
+      <a href="../#metodo">Il metodo</a>
+      <a href="../#equipe">L'équipe</a>
+      <a href="../blog/">Blog</a>
+      <a class="attivo" href="./">Regali</a>
+      <a href="../questionario/">Questionario</a>
+      <a href="../#contatti">Contatti</a>
+    </nav>
+    <a class="bottone" href="https://wa.me/393481514382?text=Ciao%20Davide!%20Vorrei%20regalare%20un%20percorso%20Che%20Postura!%20Come%20procediamo%3F" target="_blank" rel="noopener">Regala un percorso</a>
+  </div>
+</header>
+
+<main>
+  <div class="blog-testa">
+    <div class="contenitore">
+      <div class="occhiello">Regali di Natale 2026</div>
+      <h1>Regala un percorso, non una seduta</h1>
+      <p class="sotto">Tre pacchetti Che Postura! con Davide Scuderi e la Dott.ssa Morena Anastasi. Chi lo riceve prenota quando vuole, e sa dal primo giorno dove sta andando.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="contenitore">
+      <div class="occhiello">I tre percorsi</div>
+      <h2>Si parte sempre dalla valutazione</h2>
+      <p class="sotto">Prima Davide trova la causa e la tratta, poi Morena costruisce il movimento. Ogni pacchetto è lo stesso percorso, più o meno lungo.</p>
+
+      <div class="pacchetti">
+
+        <!-- 1 · Primo passo -->
+        <article class="pacchetto" id="primo-passo">
+          <div class="p-testa">
+            <div><div class="n">Voucher 1 · per cominciare</div><h3>Primo passo</h3></div>
+            <div class="p-prezzo"><div class="ora">269 €</div><div class="prima">anziché 370 €</div></div>
+          </div>
+          <div class="p-corpo">
+            <p class="p-per"><b>Per chi</b> si trascina un fastidio e non ha mai capito da dove viene. Si parte dalla valutazione e si comincia subito a muoversi.</p>
+            <div class="chi">
+              <div class="box"><div class="ruolo">Con Davide</div><ul>
+                <li>Valutazione posturale completa: foto, test muscolari, analisi del movimento</li>
+                <li>Trattamento completo, miotendineo e articolare</li>
+              </ul></div>
+              <div class="box"><div class="ruolo">Con Morena</div><ul>
+                <li>3 sedute personalizzate di movimento nella sala accanto allo studio</li>
+              </ul></div>
+            </div>
+            <p class="ritmo">Durata indicativa: un mese. Valutazione e trattamento nello stesso incontro, poi le tre sedute con Morena una a settimana.</p>
+            <div class="p-azioni">
+              <a class="bottone" href="https://wa.me/393481514382?text=Ciao%20Davide!%20Vorrei%20regalare%20il%20voucher%20di%20Natale%20%C2%ABPrimo%20passo%C2%BB%20(269%20%E2%82%AC).%20Come%20procediamo%3F" target="_blank" rel="noopener">🎁 Regala, scrivi a Davide</a>
+              <a class="bottone bordo" href="https://davidemcb.github.io/kinesiologia-studio/voucher.html?p=base">Hai già pagato? Crea il voucher</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 · Percorso -->
+        <article class="pacchetto" id="percorso">
+          <div class="p-testa">
+            <div><div class="n">Voucher 2 · il più scelto</div><h3>Percorso</h3></div>
+            <div class="p-prezzo"><div class="ora">549 €</div><div class="prima">anziché 730 €</div></div>
+          </div>
+          <div class="p-corpo">
+            <p class="p-per"><b>Per chi</b> vuole risolvere, non solo capire. Due trattamenti per sbloccare, cinque sedute per ricostruire il movimento, e gli strumenti per continuare a casa.</p>
+            <div class="chi">
+              <div class="box"><div class="ruolo">Con Davide</div><ul>
+                <li>Valutazione posturale completa con trattamento</li>
+                <li>Seconda seduta di trattamento e ritest</li>
+              </ul></div>
+              <div class="box"><div class="ruolo">Con Morena</div><ul>
+                <li>5 sedute personalizzate di movimento</li>
+                <li>Scheda degli esercizi personalizzata</li>
+              </ul></div>
+            </div>
+            <p class="in-piu"><b>In più:</b> iscrizione all'app Kinesiologia Studio con i consigli quotidiani per il benessere psicofisico e la propria area riservata con foto, test ed esercizi.</p>
+            <p class="ritmo">Durata indicativa: due mesi. Prima lo sblocco con Davide, poi Morena una volta a settimana, con un ritorno da Davide a metà percorso.</p>
+            <div class="p-azioni">
+              <a class="bottone" href="https://wa.me/393481514382?text=Ciao%20Davide!%20Vorrei%20regalare%20il%20voucher%20di%20Natale%20%C2%ABPercorso%C2%BB%20(549%20%E2%82%AC).%20Come%20procediamo%3F" target="_blank" rel="noopener">🎁 Regala, scrivi a Davide</a>
+              <a class="bottone bordo" href="https://davidemcb.github.io/kinesiologia-studio/voucher.html?p=percorso">Hai già pagato? Crea il voucher</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 · Percorso completo -->
+        <article class="pacchetto grande" id="percorso-completo">
+          <div class="p-testa">
+            <div><div class="n">Voucher 3 · il regalo grande</div><h3>Percorso completo</h3></div>
+            <div class="p-prezzo"><div class="ora">999 €</div><div class="prima">anziché 1.540 €</div></div>
+          </div>
+          <div class="p-corpo">
+            <p class="p-per"><b>Per chi</b> ha un problema di vecchia data, o per chi ami e vuoi vedere in piedi a lungo. Tutto il percorso, dallo sblocco al mantenimento, con due sedute in omaggio.</p>
+            <div class="chi">
+              <div class="box"><div class="ruolo">Con Davide</div><ul>
+                <li>Valutazione posturale completa con trattamento</li>
+                <li>3 sedute di trattamento e ritest lungo il percorso</li>
+                <li class="omaggio">1 seduta in omaggio: il primo tagliando di mantenimento</li>
+              </ul></div>
+              <div class="box"><div class="ruolo">Con Morena</div><ul>
+                <li>10 sedute personalizzate di movimento, individuali e in mini-gruppo</li>
+                <li class="omaggio">1 seduta in omaggio</li>
+                <li>Scheda degli esercizi personalizzata</li>
+              </ul></div>
+            </div>
+            <p class="in-piu"><b>In più:</b> iscrizione all'app Kinesiologia Studio con i consigli quotidiani, area riservata con foto e test, rivalutazione completa a tre mesi con il confronto prima e dopo.</p>
+            <p class="ritmo">Durata indicativa: quattro mesi. Davide ogni due settimane, poi ogni mese; Morena una volta a settimana, poi a scalare.</p>
+            <div class="p-azioni">
+              <a class="bottone" href="https://wa.me/393481514382?text=Ciao%20Davide!%20Vorrei%20regalare%20il%20voucher%20di%20Natale%20%C2%ABPercorso%20completo%C2%BB%20(999%20%E2%82%AC).%20Come%20procediamo%3F" target="_blank" rel="noopener">🎁 Regala, scrivi a Davide</a>
+              <a class="bottone bordo" href="https://davidemcb.github.io/kinesiologia-studio/voucher.html?p=completo">Hai già pagato? Crea il voucher</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="scadenza">Per averlo sotto l'albero: ordina entro il 22 dicembre. Il voucher arriva subito su WhatsApp, da stampare o inoltrare.</p>
+
+      <div class="come">
+        <div class="occhiello">Come funziona</div>
+        <ol>
+          <li>Scrivi a Davide su WhatsApp con il pacchetto scelto: ricevi il link per pagare con carta.</li>
+          <li>Dopo il pagamento crei il voucher con il nome di chi lo riceve: si stampa o si manda su WhatsApp.</li>
+          <li>Chi lo riceve prenota la valutazione su <a href="https://calendly.com/infokinesiologia/consulenza" target="_blank" rel="noopener">calendly.com/infokinesiologia</a> o al <a href="tel:+393481514382">348 151 4382</a>, e comunica il codice in studio.</li>
+        </ol>
+        <p class="nota">Il voucher vale 6 mesi dalla data di emissione e non è convertibile in denaro. Le sedute con Morena si svolgono nella sala accanto allo studio, Via Capilupi 21, Modena. Il percorso parte sempre dalla valutazione con Davide: è lì che si decide il ritmo giusto per la persona.</p>
+        <p class="social">Per lo studio: <a href="cartoline.html">le cartoline dei tre regali per i social</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contatti" id="contatti">
+    <div class="contenitore">
+      <div class="occhiello" style="color:var(--arancio-chiaro)">Hai una domanda?</div>
+      <h2>Scrivici, rispondiamo noi</h2>
+      <p class="sotto">Non sai quale percorso scegliere, o vuoi regalarlo a una persona con un problema particolare? Due righe su WhatsApp e ti consigliamo.</p>
+      <div class="recapiti">
+        <div class="recapito">
+          <div class="ruolo">Valutazione e trattamento</div>
+          <h3>Dott. Davide Scuderi</h3>
+          <a class="tel" href="tel:+393481514382">348 151 4382</a>
+          <p>Via Capilupi 21, Modena</p>
+          <div class="azioni">
+            <a class="bottone verde" href="https://wa.me/393481514382?text=Ciao%20Davide!%20Vorrei%20regalare%20un%20percorso%20Che%20Postura!%20Come%20procediamo%3F" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+        <div class="recapito">
+          <div class="ruolo">Movimento</div>
+          <h3>Dott.ssa Morena Anastasi</h3>
+          <a class="tel" href="tel:+393713682776">371 368 2776</a>
+          <p>Le sedute di movimento, nella sala accanto allo studio.</p>
+          <div class="azioni">
+            <a class="bottone verde" href="https://wa.me/393713682776" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="contenitore">
+    <p><b>Che Postura!</b> è un progetto di Davide Scuderi e Dott.ssa Morena Anastasi, Modena. <a href="../">Il sito</a> · <a href="../blog/">Blog</a> · <a href="../questionario/">Questionario</a> · <a href="../privacy.html">Informativa privacy</a></p>
+    <p>Trattamenti e attività motoria non sostituiscono la diagnosi e le terapie del medico. Bite e plantari vengono realizzati dagli studi specializzati con cui collaboriamo.</p>
+  </div>
+</footer>
+
+</body>
+</html>
