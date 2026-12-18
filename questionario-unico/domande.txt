@@ -31,6 +31,7 @@ Peso attuale (anche approssimativo) | testo | es. 70 kg
 Che lavoro fai? | testo
 Al lavoro sei soprattutto | una scelta | Seduto/a, In piedi fermo/a, In movimento, Faccio sforzi e sollevo carichi, Misto
 Quante ore al giorno stai seduto/a | una scelta | meno di 4, 4–8, più di 8
+Come ci hai conosciuto? | una scelta | Passaparola di amici o parenti, Ricerca su Google, Instagram o Facebook, Me l'ha consigliato un medico o un altro professionista, Locandina o volantino, Sono già cliente, Altro
 
 == Il motivo per cui ci scrivi
 > Se non hai dolori e vuoi solo rimetterti in movimento, scrivilo nella prima domanda e passa oltre.

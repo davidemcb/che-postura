@@ -28,6 +28,7 @@ Altezza | testo | es. 1,68 m
 Peso attuale (anche approssimativo) | testo | es. 70 kg
 Che lavoro fai? | testo
 Il tuo lavoro è prevalentemente | una scelta | Sedentario (scrivania), Attivo / in piedi, Misto
+Come ci hai conosciuto? | una scelta | Passaparola di amici o parenti, Ricerca su Google, Instagram o Facebook, Me l'ha consigliato un medico o un altro professionista, Locandina o volantino, Sono già cliente, Altro
 
 == Stato di salute e storico medico
 Hai mai avuto infortuni significativi (distorsioni, fratture, problemi a ginocchia, spalle, schiena)? | testo lungo
